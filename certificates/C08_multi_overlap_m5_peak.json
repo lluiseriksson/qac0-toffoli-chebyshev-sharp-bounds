@@ -1,0 +1,64 @@
+{
+  "schema": "QAC0-SHARP-CERT-1.0",
+  "id": "C08",
+  "mode": "toffoli_l1_sharpness",
+  "submode": "multi_qubit_overlap_bound",
+  "description": "Exact m=5 multi-qubit overlap weight W_5 near maximum c(1+s) << 3^5 = 243 (vs 18^5 = 1889568)",
+  "overlap_m": 5,
+  "cs_pairs": [
+    {
+      "c": [
+        12,
+        13
+      ],
+      "s": [
+        5,
+        13
+      ]
+    },
+    {
+      "c": [
+        12,
+        13
+      ],
+      "s": [
+        5,
+        13
+      ]
+    },
+    {
+      "c": [
+        12,
+        13
+      ],
+      "s": [
+        5,
+        13
+      ]
+    },
+    {
+      "c": [
+        12,
+        13
+      ],
+      "s": [
+        5,
+        13
+      ]
+    },
+    {
+      "c": [
+        12,
+        13
+      ],
+      "s": [
+        5,
+        13
+      ]
+    }
+  ],
+  "claimed_weight": [
+    1342205371849,
+    137858491849
+  ]
+}

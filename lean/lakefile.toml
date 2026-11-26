@@ -1,0 +1,6 @@
+name = "qac0_sharp_cert"
+version = "0.1.0"
+defaultTargets = ["Qac0SharpCert"]
+
+[[lean_lib]]
+name = "Qac0SharpCert"

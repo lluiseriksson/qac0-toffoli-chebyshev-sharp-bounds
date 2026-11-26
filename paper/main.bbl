@@ -1,0 +1,32 @@
+\begin{thebibliography}{1}
+
+\bibitem{GJL26}
+Minbo Gao, Zhengfeng Ji, and Chenghua Liu.
+\newblock A simplified proof of $\mathrm{PARITY} \notin \mathsf{QAC}^0$.
+\newblock Technical Report TR26-258, Electronic Colloquium on Computational
+  Complexity (ECCC), October 2026.
+
+\bibitem{Kin26}
+Shiva Kintali.
+\newblock $\mathrm{PARITY} \notin \mathsf{QAC}^0$ (via polarization and direct
+  induction).
+\newblock Preprint, October 2026.
+
+\bibitem{OAI26}
+{OpenAI}.
+\newblock Product-projection localization and the $\mathsf{QAC}^0$ parity lower
+  bound.
+\newblock Preprint, September 2026.
+
+\bibitem{She25}
+Alexander~A. Sherstov.
+\newblock The approximate degree of {DNF} and {CNF} formulas.
+\newblock {\em SIAM Journal on Computing}, 54(3):702--774, 2025.
+
+\bibitem{SW26}
+Xiaoming Sun and Jingheng Wang.
+\newblock $\mathsf{AC}^0 \not\subseteq \mathsf{BQAC}^0/\mathsf{qpoly}$ via
+  sublinear-degree pauli approximation.
+\newblock {\em arXiv preprint arXiv:2611.34803v1}, November 2026.
+
+\end{thebibliography}

@@ -1,0 +1,14 @@
+{
+  "schema": "QAC0-SHARP-CERT-1.0",
+  "id": "C11",
+  "mode": "chebyshev_filter_sharp",
+  "description": "N-independent Chebyshev filter at N=10^6, R=40, r=5 (deg=49 vs SW >= 1866, >=38x smaller)",
+  "N": 1000000,
+  "R": 40,
+  "r": 5,
+  "h": 44,
+  "claimed_deg_q": 49,
+  "verify_exact_mu_N": false,
+  "certified_log_L0_int_lb": 12,
+  "claimed_min_deg_speedup_int": 38
+}

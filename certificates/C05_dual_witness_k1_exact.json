@@ -1,0 +1,127 @@
+{
+  "schema": "QAC0-SHARP-CERT-1.0",
+  "id": "C05",
+  "mode": "toffoli_l1_sharpness",
+  "submode": "dual_witness_sharpness",
+  "description": "Exact 8x8 dual witness W=diag(0,1,1,-1,0,0,-1,1) certifying L1 >= 3^1 on CCZ(|+><+| x I x I)CCZ",
+  "w_diag": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "claimed_trace_WA": [
+    3,
+    1
+  ],
+  "k_copies": 1,
+  "claimed_lower_bound": 3,
+  "extra_product_projections": [
+    [
+      {
+        "c": [
+          3,
+          5
+        ],
+        "s": [
+          4,
+          5
+        ]
+      },
+      {
+        "c": [
+          5,
+          13
+        ],
+        "s": [
+          12,
+          13
+        ]
+      },
+      {
+        "c": [
+          8,
+          17
+        ],
+        "s": [
+          15,
+          17
+        ]
+      }
+    ],
+    [
+      "I",
+      {
+        "c": [
+          7,
+          25
+        ],
+        "s": [
+          24,
+          25
+        ]
+      },
+      {
+        "c": [
+          3,
+          5
+        ],
+        "s": [
+          -4,
+          5
+        ]
+      }
+    ],
+    [
+      {
+        "c": [
+          12,
+          13
+        ],
+        "s": [
+          -5,
+          13
+        ]
+      },
+      "I",
+      {
+        "c": [
+          4,
+          5
+        ],
+        "s": [
+          3,
+          5
+        ]
+      }
+    ]
+  ]
+}

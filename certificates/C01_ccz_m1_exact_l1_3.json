@@ -1,0 +1,58 @@
+{
+  "schema": "QAC0-SHARP-CERT-1.0",
+  "id": "C01",
+  "mode": "toffoli_l1_sharpness",
+  "submode": "explicit_decomposition",
+  "description": "Exact 3-qubit CCZ(|+><+| x I x I)CCZ real product-projection decomposition with L1=3 = 3^1 (vs 18^1)",
+  "n_qubits": 3,
+  "gate_pi_factors": [
+    "1",
+    "1",
+    "1"
+  ],
+  "input_k_factors": [
+    "+",
+    "I",
+    "I"
+  ],
+  "claimed_support_k": 1,
+  "claimed_l1_weight": [
+    3,
+    1
+  ],
+  "decomposition": [
+    {
+      "coeff": [
+        1,
+        1
+      ],
+      "factors": [
+        "+",
+        "I",
+        "I"
+      ]
+    },
+    {
+      "coeff": [
+        -1,
+        1
+      ],
+      "factors": [
+        "+",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "coeff": [
+        1,
+        1
+      ],
+      "factors": [
+        "-",
+        "1",
+        "1"
+      ]
+    }
+  ]
+}

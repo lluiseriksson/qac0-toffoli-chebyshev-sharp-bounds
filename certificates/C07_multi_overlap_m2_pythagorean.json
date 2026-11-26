@@ -1,0 +1,34 @@
+{
+  "schema": "QAC0-SHARP-CERT-1.0",
+  "id": "C07",
+  "mode": "toffoli_l1_sharpness",
+  "submode": "multi_qubit_overlap_bound",
+  "description": "Exact m=2 multi-qubit overlap XY-expansion weight W_2 <= 3^2 = 9 with SOS certificate",
+  "overlap_m": 2,
+  "cs_pairs": [
+    {
+      "c": [
+        4,
+        5
+      ],
+      "s": [
+        3,
+        5
+      ]
+    },
+    {
+      "c": [
+        12,
+        13
+      ],
+      "s": [
+        5,
+        13
+      ]
+    }
+  ],
+  "claimed_weight": [
+    28801,
+    4225
+  ]
+}

@@ -1,0 +1,31 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["0c86f73a6e1a7a90.olean"],
+  "m": false,
+  "i": "fb5bb62d3b3d0eaa.ilean",
+  "c": "a035bee632178573.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=D:\\Datos\\gemini\\antigravity\\scratch\\airr-frontier-lab\\paper96-qac0-toffoli-chebyshev-sharp-bounds\\lean\\.lake\\build\\lib\\lean c:\\Users\\lluis\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lean.exe D:\\Datos\\gemini\\antigravity\\scratch\\airr-frontier-lab\\paper96-qac0-toffoli-chebyshev-sharp-bounds\\lean\\Qac0SharpCert.lean -o D:\\Datos\\gemini\\antigravity\\scratch\\airr-frontier-lab\\paper96-qac0-toffoli-chebyshev-sharp-bounds\\lean\\.lake\\build\\lib\\lean\\Qac0SharpCert.olean -i D:\\Datos\\gemini\\antigravity\\scratch\\airr-frontier-lab\\paper96-qac0-toffoli-chebyshev-sharp-bounds\\lean\\.lake\\build\\lib\\lean\\Qac0SharpCert.ilean -c D:\\Datos\\gemini\\antigravity\\scratch\\airr-frontier-lab\\paper96-qac0-toffoli-chebyshev-sharp-bounds\\lean\\.lake\\build\\ir\\Qac0SharpCert.c --setup D:\\Datos\\gemini\\antigravity\\scratch\\airr-frontier-lab\\paper96-qac0-toffoli-chebyshev-sharp-bounds\\lean\\.lake\\build\\ir\\Qac0SharpCert.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["deps",
+   [["qac0_sharp_cert/Qac0SharpCert:extraDep",
+     [["@qac0_sharp_cert:extraDep", "00000000000006bb"]]],
+    ["imports", "00000000000006bb"]]],
+  ["libs",
+   [["import dynlibs", "00000000000006bb"],
+    ["package external libraries", "00000000000006bb"],
+    ["module dynlibs", "00000000000006bb"],
+    ["module plugins", "00000000000006bb"]]],
+  ["Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+   "407ce514b71d5a10"],
+  ["D:\\Datos\\gemini\\antigravity\\scratch\\airr-frontier-lab\\paper96-qac0-toffoli-chebyshev-sharp-bounds\\lean\\Qac0SharpCert.lean",
+   "5689b03f491a6d82"],
+  ["options", "00000000000006bb"],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: Qac0SharpCert", "46381225f30376e1"],
+  ["Package.id?: (some qac0_sharp_cert)", "62d965a2c5288ba1"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "a150576544a9b61d"}

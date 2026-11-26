@@ -1,0 +1,38 @@
+{
+  "schema": "QAC0-SHARP-CERT-1.0",
+  "id": "C13",
+  "mode": "minimax_advice_selector",
+  "submode": "minimax_bias",
+  "description": "Exact minimax optimal bias at M=1: a*=1 (deterministic, adv=1/2) vs Sun & Wang a_SW=3/4 (adv=1/4)",
+  "M": 1,
+  "claimed_a_star": [
+    1,
+    1
+  ],
+  "claimed_a_sw": [
+    3,
+    4
+  ],
+  "tested_biases": [
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      99,
+      100
+    ],
+    [
+      1,
+      1
+    ]
+  ]
+}

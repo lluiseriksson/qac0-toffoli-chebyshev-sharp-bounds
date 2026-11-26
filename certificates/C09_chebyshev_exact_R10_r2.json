@@ -1,0 +1,18 @@
+{
+  "schema": "QAC0-SHARP-CERT-1.0",
+  "id": "C09",
+  "mode": "chebyshev_filter_sharp",
+  "description": "Exact rational Chebyshev filter replay at N=100, R=10, r=2 (deg=16 vs SW >= 196, >=12x smaller)",
+  "N": 100,
+  "R": 10,
+  "r": 2,
+  "h": 14,
+  "claimed_deg_q": 16,
+  "verify_exact_mu_N": true,
+  "claimed_exact_mu_N_ub": [
+    1000000000000000000000000000,
+    1
+  ],
+  "certified_log_L0_int_lb": 4,
+  "claimed_min_deg_speedup_int": 12
+}

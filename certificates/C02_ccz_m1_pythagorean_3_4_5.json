@@ -1,0 +1,76 @@
+{
+  "schema": "QAC0-SHARP-CERT-1.0",
+  "id": "C02",
+  "mode": "toffoli_l1_sharpness",
+  "submode": "explicit_decomposition",
+  "description": "Exact 3-qubit CCZ(|w><w| x I x I)CCZ at Pythagorean angle (4/5, 3/5) with L1 = 73/25 < 3",
+  "n_qubits": 3,
+  "gate_pi_factors": [
+    "1",
+    "1",
+    "1"
+  ],
+  "input_k_factors": [
+    {
+      "c": [
+        4,
+        5
+      ],
+      "s": [
+        3,
+        5
+      ]
+    },
+    "I",
+    "I"
+  ],
+  "claimed_support_k": 1,
+  "claimed_l1_weight": [
+    73,
+    25
+  ],
+  "decomposition": [
+    {
+      "coeff": [
+        1,
+        1
+      ],
+      "factors": [
+        {
+          "c": [
+            4,
+            5
+          ],
+          "s": [
+            3,
+            5
+          ]
+        },
+        "I",
+        "I"
+      ]
+    },
+    {
+      "coeff": [
+        -24,
+        25
+      ],
+      "factors": [
+        "+",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "coeff": [
+        24,
+        25
+      ],
+      "factors": [
+        "-",
+        "1",
+        "1"
+      ]
+    }
+  ]
+}

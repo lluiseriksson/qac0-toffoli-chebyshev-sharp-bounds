@@ -1,0 +1,15 @@
+{
+  "schema": "QAC0-SHARP-CERT-1.0",
+  "id": "C16",
+  "mode": "minimax_advice_selector",
+  "submode": "universal_selector_hn",
+  "description": "Exact block allocation of H_10000 proving M(H_10000) <= 10000 and minimax advantage > 3x SW",
+  "n": 10000,
+  "claimed_active_blocks": 6,
+  "claimed_total_clauses": 7438,
+  "claimed_total_literals": 20363,
+  "claimed_minimax_advantage": [
+    1,
+    29750
+  ]
+}

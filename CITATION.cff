@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this paper, Lean 4 formalization, or certificate suite, please cite it as below."
+title: "Exact Optimal 3^k Generalized-Toffoli Decomposition, N-Independent Chebyshev Filters, and Minimax Advice for AC0 not subset BQAC0/qpoly"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluis"
+version: "1.0.0"
+date-released: "2026-11-26"
+license: "MIT"
+repository-code: "https://github.com/lluiseriksson/qac0-toffoli-chebyshev-sharp-bounds"

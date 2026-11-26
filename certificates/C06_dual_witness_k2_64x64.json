@@ -1,0 +1,48 @@
+{
+  "schema": "QAC0-SHARP-CERT-1.0",
+  "id": "C06",
+  "mode": "toffoli_l1_sharpness",
+  "submode": "dual_witness_sharpness",
+  "description": "Direct 64x64 matrix trace replay of W^{x2} certifying L1 >= 3^2 = 9 on CCZ^{x2}",
+  "w_diag": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "claimed_trace_WA": [
+    3,
+    1
+  ],
+  "k_copies": 2,
+  "claimed_lower_bound": 9,
+  "verify_64x64_direct": true
+}
